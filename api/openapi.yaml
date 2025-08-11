@@ -3,7 +3,6 @@ info:
   title: Terminplattform Türkei – Public API (MVP)
   version: 1.0.0
   description: >-
-    Doctolib-ähnliche Plattform für Ärzt:innen in der Türkei.
     Alle Endpunkte liefern JSON; Fehler folgen RFC 7807 (application/problem+json).
 servers:
   - url: https://api.sandbox.medbook.tr/v1
@@ -524,4 +523,5 @@ components:
         psp: { type: string, enum: [iyzico, paytr] }
         amount: { type: number }
         currency: { type: string, enum: [TRY] }
+
         status: { type: string, enum: [requires_action, succeeded, failed, refunded] }
