@@ -1,0 +1,1 @@
+INSERT INTO tenants (name) VALUES ('Pilotpraxis A') ON CONFLICT DO NOTHING;

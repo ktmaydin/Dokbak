@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  prism:
+    build:
+      context: .
+      dockerfile: Dockerfile.mock
+    ports:
+      - "4010:4010"
+    volumes:
+      - ./openapi.yaml:/app/openapi.yaml:ro
+      - ./.prism.yml:/app/.prism.yml:ro
